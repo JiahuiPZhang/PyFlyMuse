@@ -1,19 +1,10 @@
-&lt;!--
-  Image placement tip:
-  Right now, ./figs/1.png appears directly beneath the short introduction.
-  If you want the mascot image at the VERY TOP of your GitHub README (above the
-  &quot;# PyFlyMuse&quot; heading), simply cut and paste the &lt;p align=&quot;center&quot;&gt;...&lt;/p&gt;
-  block below to line 1 of this file. You can insert future figures the same way
-  using ./figs/2.png, ./figs/3.png, etc.
---&gt;
-
 # PyFlyMuse
 
 **PyFlyMuse** is a lightweight, scriptable Python toolkit for indie musicians and hobbyists who prefer composing from the command line. Built on `numpy`, `pretty_midi`, and `scipy`, it converts MIDI files to structured piano-roll arrays, writes melodies using plain-text numbered notation (Jianpu) with automatic rhythm repair, generates basic drum and chord tracks, slices or concatenates musical sections by bar, and exports MIDI/WAV files ready for SoundFont rendering.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;./figs/1.jpg&quot; alt=&quot;PyFlyMuse Mascot&quot; width=&quot;420&quot;&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="./figs/1.jpg" alt="PyFlyMuse Mascot" width="420">
+</p>
 
 ## Repository Layout
 
