@@ -12,7 +12,7 @@
 **PyFlyMuse** is a lightweight, scriptable Python toolkit for indie musicians and hobbyists who prefer composing from the command line. Built on `numpy`, `pretty_midi`, and `scipy`, it converts MIDI files to structured piano-roll arrays, writes melodies using plain-text numbered notation (Jianpu) with automatic rhythm repair, generates basic drum and chord tracks, slices or concatenates musical sections by bar, and exports MIDI/WAV files ready for SoundFont rendering.
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;./figs/1.png&quot; alt=&quot;PyFlyMuse Mascot&quot; width=&quot;420&quot;&gt;
+  &lt;img src=&quot;./figs/1.jpg&quot; alt=&quot;PyFlyMuse Mascot&quot; width=&quot;420&quot;&gt;
 &lt;/p&gt;
 
 ## Repository Layout
